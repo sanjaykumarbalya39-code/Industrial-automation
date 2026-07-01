@@ -155,7 +155,7 @@
 }
 
 .dash__title h1 {
-  font-size: 1.45rem;
+  font-size: 1.85rem;
   margin: 0 0 0.15rem;
 }
 
@@ -391,7 +391,7 @@
 
 .pill--warn {
   background: #fef3c7;
-  color: #b45309;
+  color: #b85309;
 }
 
 .pill--danger {

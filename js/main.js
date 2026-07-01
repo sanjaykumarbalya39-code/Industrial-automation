@@ -148,7 +148,7 @@
       }
     );
     applyAosPreset(
-      ".hero__actions > *, .btn-row > *, .cta-band, .subscribe-form, .form-grid > .form-group, .form-grid > fieldset",
+      ".hero__actions > *, .btn-row > *, .cta-band, .subscribe-form, .form-grid > .form-group, .form-grid > productionset",
       "zoom-in",
       {
         delayStart: 80,
@@ -561,7 +561,7 @@ if (homeSubscribeForm) {
   })();
 })();
 
-// DisasterResponse HQ — Custom enhancements
+// AutoMix — Custom enhancements
 // Always ensure logo is visible on dark backgrounds
 (function() {
   var logoImgs = document.querySelectorAll('.logo__img');

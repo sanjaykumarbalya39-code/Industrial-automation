@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="DisasterResponse HQ Command Dashboard — incident management, deployments, and operations analytics." />
-  <title>Admin Incident Dashboard</title>
+  <meta name="description" content="AutoMix Admin Dashboard — production monitoring, platform management, and operations analytics." />
+  <title>Admin Dashboard | AutoMix</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800&display=swap" rel="stylesheet" />
@@ -24,10 +24,10 @@
       <ul class="dash__nav">
         <li><a href="admin-dashboard.html" aria-current="page"><span class="dash__ico" aria-hidden="true">⌂</span>Overview</a></li>
         <li><a href="#charts"><span class="dash__ico" aria-hidden="true">▤</span>Charts</a></li>
-        <li><a href="#incidents"><span class="dash__ico" aria-hidden="true">⚠</span>Incidents</a></li>
+        <li><a href="#incidents"><span class="dash__ico" aria-hidden="true">⚠</span>Alerts</a></li>
         <li><a href="#products"><span class="dash__ico" aria-hidden="true">▦</span>Equipment</a></li>
         <li><a href="#orders"><span class="dash__ico" aria-hidden="true">⟲</span>Orders</a></li>
-        <li><a href="#team"><span class="dash__ico" aria-hidden="true">◉</span>Teams</a></li>
+        <li><a href="#crew"><span class="dash__ico" aria-hidden="true">◉</span>Teams</a></li>
         <li><a href="#inquiries"><span class="dash__ico" aria-hidden="true">✉</span>Inquiries</a></li>
         <li><a href="#reports"><span class="dash__ico" aria-hidden="true">☷</span>Reports</a></li>
         <li class="dash__divider" aria-hidden="true"></li>
@@ -39,7 +39,7 @@
       <header class="dash__top">
         <div class="dash__headerLogo">
           <a class="dash__brandLink" href="index.html" aria-label="Home">
-            <img class="logo__img" src="images/stackly-logo-disaster.webp" alt="Stackly" width="160" height="40" decoding="async" />
+            <img class="logo__img" src="images/stackly-logo-manufacturing.webp" alt="Stackly" width="160" height="40" decoding="async" />
           </a>
         </div>
         <button type="button" class="btn btn--outline btn--sm dash__menuBtn" data-dash-toggle aria-label="Open menu">☰</button>
@@ -97,7 +97,7 @@
         </article>
       </section>
 
-      <section class="dashGrid" aria-label="Incident Dashboard content">
+      <section class="dashGrid" aria-label="Admin Dashboard content">
         <div class="dashCol">
           <section id="charts" class="charts" aria-label="Charts">
             <article class="panel">
@@ -122,8 +122,8 @@
 
           <article class="panel" id="incidents">
             <div class="panel__head">
-              <h2>Active Incidents</h2>
-              <p>Ongoing events and priority alerts.</p>
+              <h2>Active Alerts</h2>
+              <p>Ongoing production events and priority notifications.</p>
             </div>
             <div class="panel__body tableWrap">
               <table class="tbl">
@@ -139,29 +139,29 @@
                 <tbody>
                   <tr>
                     <td>INC-2041</td>
-                    <td>Flood</td>
-                    <td>Riverside District</td>
+                    <td>Machine Downtime</td>
+                    <td>Production Line 3</td>
                     <td><span class="pill pill--danger">Critical</span></td>
                     <td><span class="pill pill--warn">Active</span></td>
                   </tr>
                   <tr>
                     <td>INC-2038</td>
-                    <td>Wildfire</td>
-                    <td>Northern Hills</td>
+                    <td>PLC Fault</td>
+                    <td>Assembly Line B</td>
                     <td><span class="pill pill--warn">High</span></td>
                     <td><span class="pill pill--warn">Active</span></td>
                   </tr>
                   <tr>
                     <td>INC-2035</td>
-                    <td>Earthquake</td>
-                    <td>Port Zone</td>
+                    <td>Conveyor Stoppage</td>
+                    <td>Packaging Plant</td>
                     <td><span class="pill pill--warn">High</span></td>
-                    <td><span class="pill pill--ok">Contained</span></td>
+                    <td><span class="pill pill--ok">Resolved</span></td>
                   </tr>
                   <tr>
                     <td>INC-2029</td>
-                    <td>Chemical Spill</td>
-                    <td>Industrial Park</td>
+                    <td>Sensor Calibration Error</td>
+                    <td>Machining Cell C</td>
                     <td><span class="pill pill--info">Low</span></td>
                     <td><span class="pill pill--ok">Resolved</span></td>
                   </tr>
@@ -188,44 +188,44 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <td>MON-700</td>
-                    <td>Field Medical Station Pro</td>
-                    <td>Monitoring</td>
+                    <td>IOT-700</td>
+                    <td>IIoT Edge Gateway Pro</td>
+                    <td>IoT Hardware</td>
                     <td>48</td>
                     <td><span class="pill pill--ok">In stock</span></td>
                   </tr>
                   <tr>
-                    <td>ECG-220</td>
-                    <td>CardioTrace 12L</td>
-                    <td>Cardiology</td>
+                    <td>PLC-220</td>
+                    <td>AutoMix PLC Controller</td>
+                    <td>Control Systems</td>
                     <td>6</td>
                     <td><span class="pill pill--warn">Low stock</span></td>
                   </tr>
                   <tr>
-                    <td>INF-540</td>
-                    <td>InfuseSmart LV</td>
-                    <td>Infusion</td>
+                    <td>SCR-540</td>
+                    <td>SCADA Runtime License</td>
+                    <td>Software</td>
                     <td>32</td>
                     <td><span class="pill pill--ok">In stock</span></td>
                   </tr>
                   <tr>
-                    <td>VEN-310</td>
-                    <td>RespiCare Portable Ventilator</td>
-                    <td>Respiratory</td>
+                    <td>SEN-310</td>
+                    <td>Smart Sensor Module</td>
+                    <td>Sensors</td>
                     <td>0</td>
                     <td><span class="pill pill--danger">Backorder</span></td>
                   </tr>
                   <tr>
-                    <td>DEF-180</td>
-                    <td>ShockSave AED Plus</td>
-                    <td>Cardiac</td>
+                    <td>HMI-180</td>
+                    <td>HMI Touch Panel Pro</td>
+                    <td>HMI Hardware</td>
                     <td>24</td>
                     <td><span class="pill pill--ok">In stock</span></td>
                   </tr>
                   <tr>
-                    <td>RAD-090</td>
-                    <td>TacComm Field Radio</td>
-                    <td>Communications</td>
+                    <td>NET-090</td>
+                    <td>Industrial Network Switch</td>
+                    <td>Networking</td>
                     <td>11</td>
                     <td><span class="pill pill--warn">Low stock</span></td>
                   </tr>
@@ -252,36 +252,36 @@
                 </thead>
                 <tbody>
                   <tr>
-                    <td>#ME-10492</td>
-                    <td>Harborview Health</td>
+                    <td>#AMX-10492</td>
+                    <td>Pacific Electronics Co.</td>
                     <td>$186,400</td>
                     <td>Apr 10, 2026</td>
                     <td><span class="pill pill--warn">In transit</span></td>
                   </tr>
                   <tr>
-                    <td>#ME-10488</td>
-                    <td>Lakeside Medical</td>
+                    <td>#AMX-10488</td>
+                    <td>Northern Manufacturing Ltd.</td>
                     <td>$42,900</td>
                     <td>Apr 05, 2026</td>
                     <td><span class="pill pill--ok">Active</span></td>
                   </tr>
                   <tr>
-                    <td>#ME-10471</td>
-                    <td>Metro Emergency Services</td>
+                    <td>#AMX-10471</td>
+                    <td>Metro Industrial Services</td>
                     <td>$98,750</td>
                     <td>Mar 28, 2026</td>
                     <td><span class="pill pill--ok">Delivered</span></td>
                   </tr>
                   <tr>
-                    <td>#ME-10459</td>
-                    <td>Ridgefield Relief Corps</td>
+                    <td>#AMX-10859</td>
+                    <td>Ridgeline Production Corp</td>
                     <td>$23,200</td>
                     <td>Mar 15, 2026</td>
                     <td><span class="pill pill--ok">Delivered</span></td>
                   </tr>
                   <tr>
-                    <td>#ME-10450</td>
-                    <td>Coastline Medical Center</td>
+                    <td>#AMX-10850</td>
+                    <td>Coastline Assembly Works</td>
                     <td>$314,000</td>
                     <td>Apr 18, 2026</td>
                     <td><span class="pill pill--info">Processing</span></td>
@@ -291,18 +291,18 @@
             </div>
           </article>
 
-          <article class="panel" id="team">
+          <article class="panel" id="crew">
             <div class="panel__head">
-              <h2>Deployed Teams</h2>
-              <p>Field units and operational status.</p>
+              <h2>Engineering Teams</h2>
+              <p>On-site engineers and support status.</p>
             </div>
             <div class="panel__body tableWrap">
               <table class="tbl">
                 <thead>
                   <tr>
-                    <th>Unit</th>
+                    <th>Team</th>
                     <th>Specialisation</th>
-                    <th>Deployed To</th>
+                    <th>Assigned To</th>
                     <th>Members</th>
                     <th>Status</th>
                   </tr>
@@ -310,36 +310,36 @@
                 <tbody>
                   <tr>
                     <td>Alpha-1</td>
-                    <td>Search &amp; Rescue</td>
-                    <td>Riverside District</td>
+                    <td>System Integration</td>
+                    <td>Production Line 3</td>
                     <td>12</td>
-                    <td><span class="pill pill--warn">In field</span></td>
+                    <td><span class="pill pill--warn">On-site</span></td>
                   </tr>
                   <tr>
                     <td>Bravo-3</td>
-                    <td>Medical Response</td>
-                    <td>General Hospital</td>
+                    <td>Preventive Maintenance</td>
+                    <td>Northern Manufacturing</td>
                     <td>8</td>
                     <td><span class="pill pill--ok">Standby</span></td>
                   </tr>
                   <tr>
                     <td>Charlie-2</td>
-                    <td>Hazmat</td>
-                    <td>Industrial Park</td>
+                    <td>Electrical & Controls</td>
+                    <td>Eastern Plant</td>
                     <td>6</td>
-                    <td><span class="pill pill--info">Demobilising</span></td>
+                    <td><span class="pill pill--info">Completing</span></td>
                   </tr>
                   <tr>
                     <td>Delta-4</td>
-                    <td>Logistics</td>
-                    <td>Forward Base North</td>
+                    <td>Installation & Commissioning</td>
+                    <td>Pacific Site</td>
                     <td>10</td>
-                    <td><span class="pill pill--warn">In field</span></td>
+                    <td><span class="pill pill--warn">On-site</span></td>
                   </tr>
                   <tr>
                     <td>Echo-5</td>
-                    <td>Communications</td>
-                    <td>Command Centre</td>
+                    <td>Remote Monitoring</td>
+                    <td>Operations Center</td>
                     <td>4</td>
                     <td><span class="pill pill--ok">On duty</span></td>
                   </tr>
@@ -359,23 +359,23 @@
               <ul class="list">
                 <li>
                   <strong>INQ-8831</strong>
-                  <span>ICU refresh — 42 beds · US-East</span>
+                  <span>OEE platform rollout — 12 lines · US-East</span>
                 </li>
                 <li>
                   <strong>INQ-8827</strong>
-                  <span>Infusion fleet assessment · EU-West</span>
+                  <span>ERP integration scoping · EU-West</span>
                 </li>
                 <li>
                   <strong>INQ-8816</strong>
-                  <span>Telemetry expansion · APAC</span>
+                  <span>IIoT sensor expansion · APAC</span>
                 </li>
                 <li>
                   <strong>INQ-8809</strong>
-                  <span>Emergency cache resupply · US-South</span>
+                  <span>SCADA upgrade — Plant 4 · US-South</span>
                 </li>
                 <li>
                   <strong>INQ-8801</strong>
-                  <span>Ventilator fleet renewal · Canada</span>
+                  <span>Robotic cell automation · Canada</span>
                 </li>
               </ul>
               <div style="margin-top:0.85rem;">
@@ -394,8 +394,8 @@
                 <li><strong>Review low-stock SKUs</strong><span>3 items require reorder checks.</span></li>
                 <li><strong>Approve quotes</strong><span>2 quotes pending dispatch approval.</span></li>
                 <li><strong>Reply to inquiries</strong><span>5 new threads since yesterday.</span></li>
-                <li><strong>Deploy Alpha-1 sitrep</strong><span>INC-2041 update overdue by 2h.</span></li>
-                <li><strong>Reorder VEN-310</strong><span>Ventilator backorder — urgent request.</span></li>
+                <li><strong>Review INC-2041 alert</strong><span>Machine downtime update overdue by 2h.</span></li>
+                <li><strong>Reorder SEN-310</strong><span>Smart Sensor Module backorder — urgent request.</span></li>
               </ul>
             </div>
           </article>
@@ -408,15 +408,15 @@
             <div class="panel__body">
               <ul class="list">
                 <li>
-                  <strong>Flood INC-2041 — Sitrep 3</strong>
+                  <strong>Machine Downtime INC-2041 — Status Update 3</strong>
                   <span>Filed by Alpha-1 · 2h ago</span>
                 </li>
                 <li>
-                  <strong>Wildfire INC-2038 — Resource req.</strong>
+                  <strong>PLC Fault INC-2038 — Parts Request</strong>
                   <span>Filed by Bravo-3 · 6h ago</span>
                 </li>
                 <li>
-                  <strong>Earthquake INC-2035 — After action</strong>
+                  <strong>Conveyor Stoppage INC-2035 — After action</strong>
                   <span>Filed by HQ · Yesterday</span>
                 </li>
                 <li>

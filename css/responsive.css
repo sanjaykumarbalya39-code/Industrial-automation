@@ -173,7 +173,7 @@
   /* Section lead: fill available width */
   .section__lead { max-width: 100%; }
 
-  /* Auth pages: reduce padding so form fields have more room */
+  /* Auth pages: reduce padding so form productions have more room */
   .auth-page { padding: 1rem 0.75rem; }
   .auth-card { padding: 1.5rem 1.25rem; }
 

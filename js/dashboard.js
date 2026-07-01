@@ -211,7 +211,7 @@
       mkBar(c2, ["Nov", "Dec", "Jan", "Feb", "Mar", "Apr"], [
         { label: "Training", data: [0, 1, 0, 1, 0, 1], backgroundColor: "rgba(30,107,184,0.75)" },
         { label: "Maintenance", data: [1, 0, 1, 0, 1, 0], backgroundColor: "rgba(13,148,136,0.75)" },
-        { label: "Parts", data: [0, 0, 1, 0, 1, 0], backgroundColor: "rgba(245,158,11,0.8)" },
+        { label: "Parts", data: [0, 0, 1, 0, 1, 0], backgroundColor: "rgba(285,158,11,0.8)" },
       ]);
     }
   }
